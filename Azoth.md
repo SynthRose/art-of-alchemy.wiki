@@ -1,0 +1,1 @@
+Azoth is a miraculous substance used to craft many useful alchemical devices. It also forms the basis of [[Alkahest]]. It can be crafted by combining redstone dust, glowstone dust, gunpowder, and lapis lazuli in a crafting grid (shapeless). 
