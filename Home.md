@@ -18,8 +18,7 @@ Materia gives essentia substance, and essentia gives materia form. By breaking s
 elements and recombining them in different ways, new substances can be formed.
 
 ## Alchemical Machinery
-There are three core devices that alchemists make heavy use of in their work. They are the [[Calcination
-Furnace]], [[Dissolution Chamber]], and [[Synthesis Table]]. The Calcination Furnace uses solid fuel (the
+There are three core devices that alchemists make heavy use of in their work. They are the [[Calcination Furnace]], [[Dissolution Chamber]], and [[Synthesis Table]]. The Calcination Furnace uses solid fuel (the
 same sort you'd use in a regular furnace) to burn off the essentia within a substance, leaving behind
 only materia. The Dissolution Chamber does the reverse, using alkahest (the universal solvent) to break down
 the materia of a substance and leave its essentia in solution. Finally, the materia and essentia can be
