@@ -1,5 +1,3 @@
-# Materia
-
 Materia is the physical material that all objects are made from. Although in principle all matter is interchangeable, in practice an alchemist will obtain poorer-quality materia from more common items, and richer materia from rare items. Thus, materia comes in seven grades:
 
 * **S Rank** (e.g. Nether Stars, Netherite)
