@@ -10,6 +10,8 @@ Materia is the physical material that all objects are made from. Although in pri
 
 There are rumors of an eighth **Ω Rank**, but no such a substance has never been isolated. <sup>[1]</sup> Two pieces of materia can be mixed in a crafting table to get two pieces of their average rank, rounded down. There is no known method of upgrading materia.
 
+Materia can be created in a [[Calcination Furnace]] by burning solid fuel.
+
 
 ***
 <sup>[1]</sup> Ω-Rank Materia exists for modders, modpack developers, and anyone wanting to add their own recipes. There are no plans to use it for vanilla items. 
