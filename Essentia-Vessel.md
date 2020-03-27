@@ -4,4 +4,4 @@ An Essentia Vessel allows you to transport [[essentia]] between machines, or sto
 
 To get a single-essentia vessel, use stained glass in the recipe rather than regular glass. Vessels can also be changed between types by crafting them with a dye (for a single-essentia vessel) or nether quartz (for a multi-essentia vessel). Note that this will empty the contents! The contents of a vessel can also be emptied by placing it in the crafting grid alone.
 
-To use a vessel, just hold it and press the use key on a block you wish to pull/push essentia from/to. You can change a vessel's input/output settings by sneaking while pressing the use key.
+To use a vessel, just hold it and press the use key on a block you wish to pull/push essentia from/to. You can change a vessel's input/output settings by sneaking while pressing the use key. Essentia Vessels can also be used by Dispensers.
