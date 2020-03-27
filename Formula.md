@@ -1,0 +1,1 @@
+Formulas are items that can replace target items in the [[Synthesis Table]]. They can be created in the [[Analysis Desk]] using paper and ink. Currently, Alchemy Formulas are the only type of formula; however, Brewing Formulas and Enchantment Formulas are planned. A journal to hold formulas in is also planned for the future. 
