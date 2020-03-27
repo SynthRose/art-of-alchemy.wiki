@@ -6,4 +6,4 @@ It can be crafted with [[Azoth]] using the following recipe:
 
 To use, place fuel in the bottom slot and the item to be burned in the top slot. The materia will be output in the right slot.
 
-Hoppers can insert items to be burned into the top of the block, insert fuel from the side, and pull output from the bottom.
+Hoppers can insert items to be burned into the top of the block, insert fuel into the side, and pull output from the bottom.
