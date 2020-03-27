@@ -1,4 +1,4 @@
-The Analysis Desk allows you to create [[formulas | Formula]] for use in the Synthesis Table, removing the need to keep a copy of every item you want to be able to transmute on hand. 
+The Analysis Desk allows you to create [[formulas | Formula]] for use in the Synthesis Table, obviating the need to keep a copy of every item you want to be able to transmute on hand. 
 
 It can be crafted with [[Azoth]] using the following recipe:
 
