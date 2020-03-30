@@ -1,4 +1,4 @@
-Essentia, on the other hand, is the metaphysical essence of an object. You can't interact with it directly - when not bound within an object, essentia must be dissolved into [[Alkahest]]. There are thirteen known types of essentia in this world, which have been named after celestial bodies and related concepts. In addition, each essentia has an associated dye color, which allows you to lock [[Essentia Vessels]] to specific types of essentia.
+Essentia, on the other hand, is the metaphysical essence of an object. You can't interact with it directly - when not bound within an object, essentia must be dissolved into [[Alkahest]]. There are thirteen known types of essentia in this world, which have been named after celestial bodies and related concepts. In addition, each essentia has an associated dye color, which allows you to lock [[Essentia Vessel|Essentia Vessels]] to specific types of essentia.
 
 * **Mercury**, the Essence of Flux (Magenta)
 * **Venus**, the Essence of Sparks (Pink)
