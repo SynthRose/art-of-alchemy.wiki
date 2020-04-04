@@ -17,3 +17,5 @@ Essentia, on the other hand, is the metaphysical essence of an object. You can't
 | Void     | Violet | Essence of the Stars | (Ξ) Firmament         | (N/A) Ether        |
 
 Essentia can be created in a [[Dissolution Chamber]] using [[Alkahest]]. The creative inventory also contains essentia buckets, which can be used to place essentia in the world - however, they are not obtainable in survival mode at this time.
+
+Essentia can be kept in an item with an [[Essentia Vessel]], stored in the world using an [[Essentia Tank]], and transported between blocks using [[Essentia Conduits]].
