@@ -1,4 +1,4 @@
-Alkahest is the universal solvent, used in the [[Dissolution Chamber]] to dissolve substances into essentia. It is created by mixing [[Azoth]] into water. Due to technical limitations, the crafting recipe requires an empty bucket to be filled in addition to a piece of Azoth and a water bucket. It can also be crafted with the components of Azoth rather than a piece of Azoth itself.
+Alkahest is the universal solvent, used in the [[Dissolution Chamber]] to dissolve substances into essentia.
 
 Alkahest can be placed in the world, where it will damage any entities that touch it.
 
