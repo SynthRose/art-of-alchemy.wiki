@@ -1,4 +1,4 @@
-Essentia, on the other hand, is the metaphysical essence of an object. You can't interact with it directly - when not bound within an object, essentia must be dissolved into [[Alkahest]]. There are thirteen known types of essentia in this world, which have been named after the celestial spheres. Each type is associated with a certain astrological category and elemental category, which determine how they are separated by the [[Astrological Centrifuge]] and [[Elemental Centrifuge]].
+Essentia, on the other hand, is the metaphysical essence of an object. You can't interact with it directly - when not bound within an object, essentia must be dissolved into [[Alkahest]]. There are thirteen known types of essentia in this world, which have been named after the celestial spheres. Each type is associated with a certain astrological category and elemental category, which determine how they are separated by the [[Astrological Centrifuge|Centrifuges]] and [[Elemental Centrifuge|Centrifuges]].
 
 | Essentia | Color  | Title                | Astrological Category | Elemental Category |
 |----------|--------|----------------------|-----------------------|--------------------|
