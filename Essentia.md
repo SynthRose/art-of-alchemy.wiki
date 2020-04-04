@@ -1,17 +1,19 @@
-Essentia, on the other hand, is the metaphysical essence of an object. You can't interact with it directly - when not bound within an object, essentia must be dissolved into [[Alkahest]]. There are thirteen known types of essentia in this world, which have been named after celestial bodies and related concepts. In addition, each essentia has an associated dye color, which allows you to lock [[Essentia Vessels|Essentia Vessel]] to specific types of essentia.
+Essentia, on the other hand, is the metaphysical essence of an object. You can't interact with it directly - when not bound within an object, essentia must be dissolved into [[Alkahest]]. There are thirteen known types of essentia in this world, which have been named after the celestial spheres. Each type is associated with a certain astrological category and elemental category, which determine how they are separated by the [[Astrological Centrifuge]] and [[Elemental Centrifuge]].
 
-* **Mercury**, the Essence of Flux (Magenta)
-* **Venus**, the Essence of Sparks (Pink)
-* **Tellus**, the Essence of Nature (Green)
-* **Mars**, the Essence of Blood (Red)
-* **Jupiter**, the Essence of Flame (Orange)
-* **Saturn**, the Essence of Calx (Lime)
-* **Uranus**, the Essence of Zephyr (Cyan)
-* **Neptune**, the Essence of Depths (Blue)
-* **Ceres**, the Essence of Ash (Brown)
-* **Pluto**, the Essence of Wastes (Black)
-* **Apollo**, the Essence of the Sun (Yellow)
-* **Diana**, the Essence of the Moon (Light Blue)
-* **Void**, the Essence of the Stars (Purple)
+| Essentia | Color  | Title                | Astrological Category | Elemental Category |
+|----------|--------|----------------------|-----------------------|--------------------|
+| Mercury  | Lilac  | Essence of Flux      | (Α) Inner Planet      | (🜃) Water          |
+| Venus    | Pink   | Essence of Sparks    | (Α) Inner Planet      | (🜁) Air            |
+| Tellus   | Green  | Essence of Nature    | (Α) Inner Planet      | (🜃) Earth          |
+| Mars     | Red    | Essence of Blood     | (Α) Inner Planet      | (🜂) Fire           |
+| Jupiter  | Orange | Essence of Flame     | (Β) Outer Planet      | (🜂) Fire           |
+| Saturn   | Lime   | Essence of Salt      | (Β) Outer Planet      | (🜃) Earth          |
+| Uranus   | Cyan   | Essence of Zephyr    | (Β) Outer Planet      | (🜁) Air            |
+| Neptune  | Indigo | Essence of Depths    | (Β) Outer Planet      | (🜃) Water          |
+| Ceres    | Brown  | Essence of Ash       | (Γ) Other Body        | (🜃) Earth          |
+| Pluto    | Teal   | Essence of Wastes    | (Γ) Other Body        | (🜁) Air            |
+| Apollo   | Yellow | Essence of the Sun   | (Γ) Other Body        | (🜂) Fire           |
+| Diana    | Blue   | Essence of the Moon  | (Γ) Other Body        | (🜃) Water          |
+| Void     | Violet | Essence of the Stars | (Ξ) Firmament         | (N/A) Ether        |
 
 Essentia can be created in a [[Dissolution Chamber]] using [[Alkahest]]. The creative inventory also contains essentia buckets, which can be used to place essentia in the world - however, they are not obtainable in survival mode at this time.
