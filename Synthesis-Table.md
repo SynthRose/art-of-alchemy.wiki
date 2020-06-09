@@ -4,4 +4,4 @@ To use, fill the table with essentia using an [[Essentia Vessel]], place materia
 
 Normally, hoppers can insert items into the materia slot from the top and into the target slot from the side, and pull from the output slot on the button. However, while the Synthesis Table is receiving redstone power, hoppers can pull from the target slot as well, and the side input switches to the output slot (to allow inserting containers). Dispensers can be used with Essentia Vessels to automate essentia extraction and insertion.
 
-With default recipes, the Synthesis Table can be upgraded using a [[Philosopher's Stone]].
+With default recipes, the Synthesis Table can be upgraded using a [[Philosopher's Stone]]. This is required if you wish to transmute with high-rank materia.
