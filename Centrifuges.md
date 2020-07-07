@@ -4,7 +4,7 @@ The Astrological Centrifuge separates essentia into:
 * (Α) Inner Planets, consisting of Mercury, Venus, Tellus, and Mars
 * (Β) Outer Planets, consisting of Jupiter, Saturn, Uranus, and Neptune
 * (Γ) Other Bodies, consisting of Ceres, Pluto, Apollo, and Diana
-* (Ξ) The Firmament, including only Void (symbol: xi)
+* (Ξ) The Firmament, including only Void
 
 
 The Elemental Centrifuge separates essentia into:
